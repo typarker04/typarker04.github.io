@@ -5,7 +5,7 @@
 // ─────────────────────────────────────────────────────────────
 window.CONTENT = {
   name: "Tyler Parker",
-  tagline: "[One sentence: what you study or do, and what you're curious about.]",
+  tagline: "Current senior at UW-Madison studying Data Sceince & Econ",
 
   // Short paragraph(s) under your name. Keep it human.
   about: [
@@ -22,35 +22,49 @@ window.CONTENT = {
 
   experience: [
     {
-      dates: "2025 – Present",
-      title: "[Job title]",
-      org: "[Company]",
-      place: "[City, ST]",
-      body: "[What you did and what changed because of it. One or two sentences; the resume has the bullets.]"
+      dates: "Summer 2026",
+      title: "Robotics Software Test Engineer",
+      org: "Locus Robotics",
+      place: "Nashua, NH",
+      body: "I was apart of the Advanced Products Group working on SKU classification in the picking stack." +
+            "I gained valuable experience working alongside talented engineers curating a dataset, training " +
+            "evaluating baseline measurements to benchmark various models, and then training, finetuning, and integrating" +
+            "with the ROS pick stack."
+      
     },
     {
-      dates: "2024 – 2025",
-      title: "[Job title]",
-      org: "[Company]",
-      place: "[City, ST]",
-      body: "[What you did and what you learned.]"
+      dates: "Summers 2023 - 2025",
+      title: "Head Lifeguard",
+      org: "Brooks School Summer Programs",
+      place: "North Andover, MA",
+      body: "This role taught me the importance of leadership, especially when spending long periods of time with the same" + 
+            "group of people day in and day out. Balancing camp logistics and fostering team cameraderie were daily parts of the job,"+
+            "but I found out that developing close relationsips with the people around you makes every part of the job easier and more enjoyable."
     }
   ],
 
   projects: [
     {
-      year: "2025",
-      name: "[Project name]",
-      body: "[What it is, why you made it, and what you used.]",
+      year: "2025 - Present",
+      name: "Inventory Automate",
+      body: "In collaboration with the UW Madison Tech Exploration Lab, my team was able to build an automated 3D classification system, primarily focusing on bar storage rooms. " +
+            "My team and I conducted market research to get a sense on the level of demand for this type of product. Users are able to generate 3d scenes of their storage rooms, which" +
+            "We then run through a classification pipeline we built from the ground up. By implementing shape filtering, clustering, and 6-dimensional classification algorithms based on " +
+            "the xyz and rgb coordinates of a clustered region of point clouds. By utilizing photogrammetry and LiDAR data, we were able to achieve high accuracy on our scans which was " + 
+            "conducive to business analytics and stockkeeping efficiency.",
       links: [
-        { label: "Code", href: "https://github.com/typarker04" }
+        {label: "Post", href: "https://lnkd.in/p/gXcNXzDs"}
       ]
     },
     {
-      year: "2024",
-      name: "[Project name]",
-      body: "[What it is, why you made it, and what you used.]",
-      links: []
+      year: "Jan 2026",
+      name: "NFL Matchup Predictor",
+      body: "I built a logistic regression model that estimates the winner of an NFL game by comparing the exponentially weighted means of various stats." +
+            "I used the nflpy api to access weekly data and compare my engineered features against one another. I trained my model on 2020-2024 season data and tested it" +
+            "on the 2025 season. I was able to achieve 65% accuracy, roughly mirroring the Vegas moneyline accuracy.",
+      links: [
+        { label: "Code", href: "https://github.com/typarker04/nfl_game_predictor" }
+      ]
     }
   ],
 
@@ -63,8 +77,7 @@ window.CONTENT = {
 
   // Latest activity pulled from strava-latest.json (updated by the
   // GitHub Action). Set to false to hide it.
-  showStrava: true,
+  showStrava: true
 
   // Footer note. Delete the line to hide it.
-  footer: "Set in Newsreader. No tracking, no cookies."
 };
