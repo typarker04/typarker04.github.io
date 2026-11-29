@@ -5,11 +5,11 @@
 // ─────────────────────────────────────────────────────────────
 window.CONTENT = {
   name: "Tyler Parker",
-  tagline: "Current senior at UW-Madison studying Data Sceince & Econ",
+  tagline: "Current senior at UW-Madison studying Data Science & Econ",
 
   // Short paragraph(s) under your name. Keep it human.
   about: [
-    "[Two or three sentences about your background and what you're working toward. This page is a companion to my resume, so focus on the story behind the bullet points.]"
+    " "
   ],
 
   // Shown in the header. Remove any you don't want.
@@ -17,28 +17,28 @@ window.CONTENT = {
     { label: "Email",    href: "mailto:trparker@wisc.edu" },
     { label: "GitHub",   href: "https://github.com/typarker04" },
     { label: "LinkedIn", href: "[https://linkedin.com/in/your-handle]" },
-    { label: "Resume",   href: "[files/resume.pdf]" }
+    { label: "Resume",   href: "files/Tyler_Parker_Resume.pdf" }
   ],
 
   experience: [
     {
       dates: "Summer 2026",
-      title: "Robotics Software Test Engineer",
+      title: "Robotics Software Test Engineer Intern",
       org: "Locus Robotics",
       place: "Nashua, NH",
-      body: "I was apart of the Advanced Products Group working on SKU classification in the picking stack." +
+      body: "I was apart of the Advanced Products Group working on SKU classification in the picking stack. " +
             "I gained valuable experience working alongside talented engineers curating a dataset, training " +
             "evaluating baseline measurements to benchmark various models, and then training, finetuning, and integrating" +
             "with the ROS pick stack."
       
     },
     {
-      dates: "Summers 2023 - 2025",
+      dates: "Summers 2022 - 2025",
       title: "Head Lifeguard",
       org: "Brooks School Summer Programs",
       place: "North Andover, MA",
       body: "This role taught me the importance of leadership, especially when spending long periods of time with the same" + 
-            "group of people day in and day out. Balancing camp logistics and fostering team cameraderie were daily parts of the job,"+
+            "group of people day in and day out. Balancing camp logistics and fostering team cameraderie were daily parts of the job, "+
             "but I found out that developing close relationsips with the people around you makes every part of the job easier and more enjoyable."
     }
   ],
@@ -53,7 +53,8 @@ window.CONTENT = {
             "the xyz and rgb coordinates of a clustered region of point clouds. By utilizing photogrammetry and LiDAR data, we were able to achieve high accuracy on our scans which was " + 
             "conducive to business analytics and stockkeeping efficiency.",
       links: [
-        {label: "Post", href: "https://lnkd.in/p/gXcNXzDs"}
+        {label: "Post", href: "https://lnkd.in/p/gXcNXzDs"},
+        {label: "Demo", href: "fill here"}
       ]
     },
     {
@@ -70,9 +71,9 @@ window.CONTENT = {
 
   // Outside of work. A name and a line each.
   interests: [
-    { name: "[Running]",     body: "[A line about it: a favorite route, a goal, how you got into it.]" },
-    { name: "[Hiking]",      body: "[A line about it.]" },
-    { name: "[Something]",   body: "[A line about it.]" }
+    { name: "Running",     body: "I've done the Madison Marathon twice and am aiming for qualifying for Boston in the coming years." },
+    { name: "Triathlon training",      body: "I did the Maine half ironman in 2025 and want to do a full ironman in 2028." },
+    { name: "Golf",   body: "Proud to say that I maintain a 5 handicap." }
   ],
 
   // Latest activity pulled from strava-latest.json (updated by the
