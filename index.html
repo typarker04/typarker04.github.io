@@ -1,67 +1,228 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
-<!--
-	This document provides the basis of a semantically structured web page 
-	authored in XHTML 1.0 Transitional using established Cornell University
-	naming conventions.
--->
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-	<title>Panle Jia Barwick</title>
-	<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
- 	<link href="styles.css" rel="stylesheet" type="text/css">
-<!--
-	All layout and formatting should be controlled through Cascading Stylesheets (CSS).
-	The following link tag should appear in the head of every page in the website. see
-	styles/screen.css.
--->
-	<link rel="stylesheet" type="text/css" media="screen" href="styles/screen.css" />
-	
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tyler Parker</title>
+<meta name="description" content="Tyler Parker: experience, projects, and interests outside of work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  /* Theme: change these to restyle the whole page. */
+  :root {
+    --bg: #fbfaf7;
+    --fg: #1a1a1a;
+    --muted: #6d6a64;
+    --rule: #dcd9d2;
+    --measure: 40rem;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --fg: #e8e6e1; --muted: #98958e; --rule: #333230; }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--serif);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    font-optical-sizing: auto;
+  }
+  main { max-width: var(--measure); margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
+
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: var(--muted); }
+  a:hover { text-decoration-color: var(--fg); }
+  :focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+
+  h1 { font-size: 2rem; font-weight: 500; line-height: 1.2; margin: 0 0 0.35rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1rem; font-weight: 400; font-style: italic; color: var(--muted); margin: 0 0 1.25rem; }
+  p  { margin: 0 0 1em; }
+
+  header { margin-bottom: 3.5rem; }
+  .tagline { color: var(--muted); margin: 0 0 1.5rem; }
+  .links { list-style: none; margin: 1.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 1rem; }
+
+  section { margin-top: 3.5rem; }
+
+  /* Rows: date in a narrow left column, content on the right. */
+  .row { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1.5rem; padding: 0 0 1.5rem; }
+  .row:last-child { padding-bottom: 0; }
+  .when { color: var(--muted); font-size: 0.95rem; padding-top: 0.15rem; font-variant-numeric: lining-nums tabular-nums; }
+  .what h3 { font-size: 1.125rem; font-weight: 500; margin: 0; line-height: 1.4; }
+  .what .sub { color: var(--muted); }
+  .what p { margin: 0.35rem 0 0; }
+  .what .more { margin-top: 0.35rem; font-size: 1rem; }
+  .what .more a + a { margin-left: 1rem; }
+
+  .strava { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); display: flex; align-items: center; gap: 1.25rem; }
+  .strava[hidden] { display: none; }
+  .strava svg { flex: none; width: 7.5rem; height: 4.75rem; }
+  .strava path { fill: none; stroke: var(--fg); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .strava circle { fill: var(--fg); }
+  .strava .label { color: var(--muted); font-size: 0.9rem; }
+  .strava .stats { color: var(--muted); font-size: 0.95rem; font-variant-numeric: lining-nums tabular-nums; }
+
+  footer { margin-top: 5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+
+  @media (max-width: 34rem) {
+    main { padding-top: 3rem; }
+    .row { grid-template-columns: 1fr; padding-bottom: 1.5rem; }
+    .when { padding: 0 0 0.1rem; }
+  }
+</style>
 </head>
+<body>
+<main>
+  <header>
+    <h1 id="name"></h1>
+    <p class="tagline" id="tagline"></p>
+    <div id="about"></div>
+    <ul class="links" id="links"></ul>
+  </header>
 
-<body>	
-	<div class="wrapper">
-		<div id="body">
-			<div class="text">
-				<div align="center" class="head"><br />
-				   <ul id="nav">
-					<li><a href="index.html">Main</a></li>
-					<li><a href="publications.html">Research</a></li>
-					<li><a href="data.html">Data</a></li>
-					<li><a href="courses.html">Teaching</a></li>
-					<li><a href="files/Vita_Barwick.pdf" target="_blank">CV</a></li>
-					<li><a href="https://papsi.wisc.edu/">PAPSI</a></li>
-				   </ul>
-				   <br />
-				</div>
-				<br /><br />
-			</div>
-			<br /><br />
-			<img class="li" src="files/facpic_jia.jpeg" alt="Panle Jia Barwick" />
-			<br />
-			<div class="head"><br />
-				<p>
-					<b>Panle Jia Barwick</b> is the Todd E. and Elizabeth H. Warnock Distinguished Chair Professor in the Department of Economics at UW-Madison. She is a faculty research associate at the <em><a href="https://www.nber.org/people/panle_barwick?page=1&perPage=50", target="_blank">National Bureau of Economic Research (NBER)</a></em>
-				 a research fellow at the <em><a href="https://cepr.org/", target="_blank">Center for Economic Policy Research (CEPR)</a></em>, and was elected a Fellow of the Econometric Society in 2026,
-					Her expertise includes Industrial Organization, Chinese Economy, Applied Microeconomics, and Applied Econometrics with a strong interest in environmental economics. Her papers have appeared in top Economic journals, including the American Economic Review, Econometrica, the Quarterly Journal of Economics, and the Review of Economic Studies.
-					She is a co-founder and co-director of UW-Madison's <a href="https://papsi.wisc.edu/", target="_blank">Pan Asia Pacific Sustainability Initiative (PAPSI)</a>. 
-					She also co-founded <a href="https://china.dyson.cornell.edu/", target="_blank">Cornell Institute for China Economic Research (CICER)</a> and currently serves as its board member. 
-					She is an associate editor for the 
-					<em><a href="https://www.aeaweb.org/journals/app/editors", target="_blank">American Economic Journal: Applied Economics</a></em>, <em><a href="https://www.aeaweb.org/journals/jep", target="_blank">Journal of Economic Perspectives</a></em>, 
-					<em><a href="https://www.rje.org/editorial-board.html", target="_blank">Rand Journal of Economics</a></em>, and <em><a href="https://www.sciencedirect.com/journal/international-journal-of-industrial-organization/about/editorial-board", target="_blank">International Journal of Industrial Organization</a></em>, 
-					and an editorial board member of <em><a href="https://www.sciencedirect.com/journal/journal-of-urban-economics/about/editorial-board", target="_blank">Journal of Urban Economics</a></em> and <em><a href="https://voxchina.org/index/lists_about", target="_blank">VoxChina</a></em>.
-				<br/><br/><br/>
-				
-				<b>Contact Information:</b><br/>
-				7422 Social Sciences Building, UW-Madison, Madison 53706<br>
-				Email: <a href="mailto:panle.barwick@gmail.com">panle.barwick@gmail.com</a> and <a href="mailto:pbarwick@wisc.edu">pbarwick@wisc.edu</a>
-				</p> 	
-			</div>
+  <section id="experience" hidden><h2>Experience</h2></section>
+  <section id="projects" hidden><h2>Projects</h2></section>
+  <section id="interests" hidden>
+    <h2>Outside of work</h2>
+    <div id="interest-rows"></div>
+    <div class="strava" id="strava" hidden>
+      <div id="strava-map"></div>
+      <div>
+        <div class="label">Latest activity</div>
+        <div id="strava-name"></div>
+        <div class="stats" id="strava-stats"></div>
+      </div>
+    </div>
+  </section>
 
-			<p class="footer">&copy; 2024 University of Wisconsin-Madison Department of Economics</p>
-		</div>
-		<p class="clear"></p>
-	</div>
+  <footer id="footer" hidden></footer>
+</main>
+
+<script src="content.js"></script>
+<script>
+(function () {
+  var C = window.CONTENT || {};
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Build elements with textContent only, so content can't inject markup.
+  function el(tag, props, children) {
+    var n = document.createElement(tag);
+    for (var k in (props || {})) {
+      if (k === 'text') n.textContent = props[k];
+      else if (k === 'class') n.className = props[k];
+      else n.setAttribute(k, props[k]);
+    }
+    (children || []).forEach(function (c) { if (c) n.appendChild(c); });
+    return n;
+  }
+  function link(l) {
+    var external = /^https?:/.test(l.href);
+    var a = el('a', { href: l.href, text: l.label });
+    if (external) { a.target = '_blank'; a.rel = 'noopener'; }
+    return a;
+  }
+  function row(when, title, sub, body, links) {
+    var what = el('div', { class: 'what' }, [
+      el('h3', {}, [document.createTextNode(title), sub ? el('span', { class: 'sub', text: ' · ' + sub }) : null]),
+      body ? el('p', { text: body }) : null,
+      links && links.length ? el('div', { class: 'more' }, links.map(link)) : null
+    ]);
+    return el('div', { class: 'row' }, [el('div', { class: 'when', text: when || '' }), what]);
+  }
+  function fill(id, rows) {
+    var s = $(id);
+    if (!rows.length) return;
+    rows.forEach(function (r) { s.appendChild(r); });
+    s.hidden = false;
+  }
+
+  document.title = C.name || document.title;
+  $('name').textContent = C.name || '';
+  $('tagline').textContent = C.tagline || '';
+  (C.about || []).forEach(function (t) { $('about').appendChild(el('p', { text: t })); });
+  (C.links || []).forEach(function (l) { $('links').appendChild(el('li', {}, [link(l)])); });
+
+  fill('experience', (C.experience || []).map(function (e) {
+    return row(e.dates, e.title, [e.org, e.place].filter(Boolean).join(', '), e.body);
+  }));
+  fill('projects', (C.projects || []).map(function (p) {
+    return row(p.year, p.name, '', p.body, p.links);
+  }));
+
+  var irows = (C.interests || []).map(function (i) { return row('', i.name, '', i.body); });
+  irows.forEach(function (r) {
+    r.style.gridTemplateColumns = '1fr';
+    $('interest-rows').appendChild(r);
+  });
+  if (irows.length || C.showStrava) $('interests').hidden = false;
+
+  if (C.footer) { $('footer').textContent = C.footer; $('footer').hidden = false; }
+
+  // ── Strava: latest activity as a one-line summary with a tiny route trace ──
+  function decode(str) {
+    var i = 0, lat = 0, lng = 0, out = [];
+    while (i < str.length) {
+      var s = 0, r = 0, b;
+      do { b = str.charCodeAt(i++) - 63; r |= (b & 31) << s; s += 5; } while (b >= 32);
+      lat += (r & 1) ? ~(r >> 1) : (r >> 1);
+      s = 0; r = 0;
+      do { b = str.charCodeAt(i++) - 63; r |= (b & 31) << s; s += 5; } while (b >= 32);
+      lng += (r & 1) ? ~(r >> 1) : (r >> 1);
+      out.push([lat / 1e5, lng / 1e5]);
+    }
+    return out;
+  }
+  function route(poly) {
+    var pts = decode(poly);
+    if (pts.length < 2) return null;
+    var W = 120, H = 76, pad = 6;
+    var k = Math.cos(pts[0][0] * Math.PI / 180);
+    var xs = pts.map(function (p) { return p[1] * k; }), ys = pts.map(function (p) { return p[0]; });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs);
+    var y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+    var sc = Math.min((W - 2 * pad) / Math.max(x1 - x0, 1e-9), (H - 2 * pad) / Math.max(y1 - y0, 1e-9));
+    var ox = (W - (x1 - x0) * sc) / 2, oy = (H - (y1 - y0) * sc) / 2;
+    var xy = pts.map(function (p) { return [ox + (p[1] * k - x0) * sc, H - oy - (p[0] - y0) * sc]; });
+    var d = xy.map(function (p, n) { return (n ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join('');
+    var NS = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Route trace');
+    var path = document.createElementNS(NS, 'path'); path.setAttribute('d', d);
+    var dot = document.createElementNS(NS, 'circle');
+    dot.setAttribute('cx', xy[0][0]); dot.setAttribute('cy', xy[0][1]); dot.setAttribute('r', 2.5);
+    svg.appendChild(path); svg.appendChild(dot);
+    return svg;
+  }
+
+  if (C.showStrava) {
+    fetch('strava-latest.json').then(function (r) { return r.json(); }).then(function (a) {
+      var mi = a.distance_m / 1609.344;
+      var mins = Math.round(a.moving_time_s / 60);
+      var pace = a.moving_time_s / 60 / mi;
+      var pm = Math.floor(pace), ps = Math.round((pace - pm) * 60);
+      if (ps === 60) { pm += 1; ps = 0; }
+      var when = new Date(a.start_date).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+      var stats = [mi.toFixed(1) + ' mi', mins + ' min'];
+      if (/run/i.test(a.type)) stats.push(pm + ':' + String(ps).padStart(2, '0') + ' /mi');
+      stats.push(when);
+
+      var name = $('strava-name');
+      var a1 = el('a', { href: 'https://www.strava.com/activities/' + a.id, text: a.name, target: '_blank', rel: 'noopener' });
+      name.appendChild(a1);
+      $('strava-stats').textContent = stats.join(' · ');
+      var svg = a.map_polyline ? route(a.map_polyline) : null;
+      if (svg) $('strava-map').appendChild(svg);
+      $('strava').hidden = false;
+    }).catch(function () { /* no data or opened from file://; stay hidden */ });
+  }
+})();
+</script>
 </body>
-
 </html>
