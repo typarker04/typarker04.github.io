@@ -1,10 +1,10 @@
 {
-  "name": "Lunch Trail Run",
-  "type": "Run",
-  "distance_m": 5080.8,
-  "moving_time_s": 1800,
-  "total_elevation_gain_m": 99.0,
-  "start_date": "2026-12-16T11:45:36Z",
-  "id": 21368421005,
-  "map_polyline": "{~gcGdsbqLAQXs@n@cAL]h@k@Zg@BMAQI[Km@C[EMIq@K_@Ey@Gg@UiASmAj@cC?UQ_@SMYCc@SMMGICYGSu@w@UOo@gAU[Wg@a@Q]K[CSBEAIIIE[AICYYMWGi@I]WiBG}@GQSYBMQmA@UFU\\[f@Gj@YHCXONGPBRFT?|@c@tBq@NMF[PKRYHCb@Ub@IJGJw@@YEUWs@OQGQIKIa@[k@Us@IOUUEKEKAi@Sq@Ea@}@qC?WBQV_@DSJOPQpAG^SVB^IZ?|@Yj@IFE^IXAvA_@j@E~@Wh@Gb@Mh@GVQLE|@It@SBEREHEZGDEByAFYHUv@cAP[Vy@HOBKEa@@]N}@Bg@Ke@g@s@a@]KG{@Q]AQw@Vr@f@Df@LRH^X\\`@@FTd@@LEd@U~@ATHT?LMXSr@c@t@YXMPSf@CV?VBn@EJy@`@O@EBI@SJeAPYRi@DIDq@R[?KDO@OFe@HeAJWPkANcATIFg@H[Fs@?e@RWAQDa@?UNOTO^QRCL@J\\r@x@xCDd@?RBL`@d@z@zB\\l@LNFVJVFZ@XIbAEFm@Pg@ZKLOJKLSb@uDzAYBa@I_@FcAd@[?MFQLMLEP?PLjATv@Dh@DFPhAP`BNb@ZX\\DVLZANBd@N^Tb@r@d@l@JVJPjAlALh@XVZTTHLHX^@FMbAOp@GRAPVfAZrB@`@LtAJ`@Hp@J^Fh@ELq@fAi@fAM\\m@hA]XICEK"
+  "name": "Zwift - Back to Basics",
+  "type": "VirtualRide",
+  "distance_m": 16215.5,
+  "moving_time_s": 3372,
+  "total_elevation_gain_m": 460.0,
+  "start_date": "2026-12-17T11:10:24Z",
+  "id": 21379370757,
+  "map_polyline": "hnofAmuaz^{~@HoXEe@Gg@UeCuB[M_@Co@N_@j@Qx@OdCSp@]\\o@Jk@MWg@Gw@@cCKk@[_@u@Ik@HY\\Mp@DhCEf@Sd@q@Lg@IUWMw@?cCGw@Uk@i@Ms@HWd@K|@ChCIr@a@Pm@IOYGa@E_DGy@Wg@o@Mk@LO^Cz@PrCGV[RS@QIcAgAcAQyDIwD?]HGLCLF\\JJ\\Hl@Ml@q@ZMxFDl@JVLx@~@ZF\\MN[@_@QmC@c@Na@^Md@@\\TLb@Dd@BxCDd@P`@`@Nb@EV]Dc@J}DLa@^Sd@A`@PN`@HhA?rBFb@Nb@^Pb@Bb@KT]Fe@CuCFe@P_@`@Od@A`@HXZHb@@xDL`@VV`@Jb@C^MTYVaAZiDN]XU\\I`@B\\LpC|BXJz@HjyAAZ@TLd@b@j@NVAb@]Li@EUY_@g@Mg@Hi@j@c@LgnAB_ACSBKRC|DRv@f@h@p@VZ@z@Qh@Ln@h@\\|@?~@w@xFOf@w@bAKZAl@T~@TZ`@JXEfAg@N@b@NV^Df@GTs@j@KT?VRn@PPXDhA_@ZDbB|Ap@Zr@NnAEVFn@|@TfAGn@c@|@u@n@}@`@o@FqBo@Y@WJWn@SpAWbFEXa@h@o@VYBYEgA[YBSN_@v@Iz@?`AZz@ARa@n@c@LmAc@m@IWB_AZyAfAKP?j@Ph@|@|@@TGj@e@hBc@v@QL}@@SDU`@Id@E|@?dBXdBBf@Kf@e@lA?h@Rb@hAl@RRH~@KhAk@lCUd@aAx@GPEf@Lb@dAvAvAvAhBr@`CPr@VFTAV{@`DOfBBh@HPp@n@HRATMTc@ZUDWEsAm@WAg@Tk@lAUbBU^_BtA[h@a@rDPVZL~Ez@PAJKPoAPKhB@f@A^YFS[eBI{BQ_@[Uu@E]LM^MrAGNMDcCOc@UqAiAi@OW@WFg@\\]f@Uj@_@xBC|BV`BZh@PPl@VvC^n@VLTBZCXOTo@LcB@g@VEVHTj@|@BVCXm@zAs@v@AX`@d@tAl@z@jAh@Vn@DzAc@V?j@VDX[fABVhArDFl@?l@MbAq@vCw@pGLb@h@Zl@Dv@K"
 }
