@@ -1,10 +1,10 @@
 {
-  "name": "Zwift - Attack!",
-  "type": "VirtualRide",
-  "distance_m": 25569.3,
-  "moving_time_s": 3489,
-  "total_elevation_gain_m": 216.0,
-  "start_date": "2026-12-20T11:03:34Z",
-  "id": 21412472917,
-  "map_polyline": "dl`fAsfxy^dDAb@WPa@?o@_@m@yCOc@{@Le@VSlCE\\[?eTn@aDr@_Bx@aAdEwBt[}Uh@m@Fq@_@eAoEcGuA}Ce@uBEyA`AcDFk@aDcGc@Ww@IkCViDYcATSS^]`Dk@B]S_@UOi@BeFdBw@UsC_COm@F{AVa@pASPmD]yDw@gAs@G}@d@eAFy@fB[NcADa@c@o@_Cs@yAAs@x@wB|AaBRqA~@cAFm@mFwOc@iBGgA`@{@fAa@vAXbB`Bh@O@e@{CaI_A{AqBiAiHyBgC}A_ByAo@iAu@}BW_BAmAL{@l@_AhGiEr@aAG_AoCyBO]F]rCc@`ECXLH\\[pAm@P]MI_@FeHd@iAZAX^zBzI^^j@F`@[DcAaCeJAqAzGeA`H{FlB{@xHDpDf@t@b@r@bA^tADlAa@dAaCfC]bAGdBNlFUfAm@@}Bw@y@Ao@ZmB~Bw@f@mOxBwDfAs@l@Q`AExCPnARTz@BhGgBxDk@jEc@fCBpStENHA|AL`@zA`Ar@bB`@AdAu@`@B|BxDf@b@l@Q`B_Fj@c@|@^lDjD`ATtBU^RDVa@f@iAGy@TD^l@TRX[d@s@AaBk@gAJiAb@wAbBiChBq@fAaAjEg@fF?hCl@xI]vF}@vCmE`IeCfCo@bDkAxBD`A`D`GiAfE@pA^nBjBfEpEfGNl@Gp@u\\|VgExBgAvAw@lBc@zBBpJVj@l@NnCId@STq@A_F[s@k@AgA`@mH?m@d@?bGf@dAbGjCfBk@pAAXR@tRKlAUf@_MfGcMAk@k@Uy@Aa@Xk@EQ{A{A]qA}@}@IoIP[zA_@|AiAdBa@Xs@JmA^s@HaB^Wf@?r@`@QlC\\zAI`@u@n@A`@~@zBCfAPn@XTr@BxE@j@SXw@]eA[M_CG_@a@E_@^s@hCCb@Y@eT^uBv@uBhA}ApEcCj\\qVLo@Q}@eEwFwByE]mBAsANcAr@wA@o@_D{FSU_AKiCVwDYgAPGYf@[rC_@Eu@g@[y@L{DzAgAUuCaCKc@N{BnAOV]H{Dm@}DcAq@wAh@aADaAlBmARg@[gAmDWW_@Ce@^}I|OkFdN_IdQ}FvSgCpRw@vCi@j@Oe@XoQUeDg@}A"
+  "name": "Afternoon Run",
+  "type": "Run",
+  "distance_m": 11440.7,
+  "moving_time_s": 3613,
+  "total_elevation_gain_m": 0,
+  "start_date": "2026-12-21T16:55:01Z",
+  "id": 21425568063,
+  "map_polyline": ""
 }
