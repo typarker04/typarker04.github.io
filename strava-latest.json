@@ -1,10 +1,10 @@
 {
-  "name": "Afternoon Run",
+  "name": "Morning Run",
   "type": "Run",
-  "distance_m": 7256.0,
-  "moving_time_s": 2234,
-  "total_elevation_gain_m": 23.0,
-  "start_date": "2026-12-28T13:04:51Z",
-  "id": 21504394328,
-  "map_polyline": "q_v~CbwirNCAMw@DKhA_@v@Md@O`AS^O\\ErA[zAOd@KxBWr@Mv@GvAYf@OVCXIdAOV?v@MxAM|@Of@Cv@Md@CvAMn@MtBYx@G`@GRIPEfC[dAGTH^Bn@?b@ETIVAzBYh@ClAM`ABd@Ih@EN@VAfJgAjD[x@C`BQxBMbBQf@?pAOvCQjAO`F]FC?C_@_@@_@OwCYqDEgCBMLU`@G`@HdACx@KV?pAMh@?p@INBl@QpAKdCIxAQfACZGPc@HCrAG|AOpAGdCYlAClBOJARx@NtD^|DJlB?^EJCBg@BaAJ{@DqCXi@?u@MIECMGy@AWE_@@YCcAGIKEk@BYDKAi@FW?eCXQ?QGK@cAFIDkEV]NARPbDHn@ALCDIFi@LcBN_BHk@HkCV}BLaBN[@y@Hy@D{@N}DVuBRcAD_ALoDT}CZaAPmAJyBX}@@q@FWDq@A]BK?{ARyAFgBVe@Bo@EKGSCi@Bw@JiAN{@V{APy@FkC\\kAJiAPo@BsANw@LuAL}B`@i@N_APiD^c@JyDh@qAT_AXe@HkA^wA^KF?JBT?XLlBKgACWBK"
+  "distance_m": 6445.9,
+  "moving_time_s": 1962,
+  "total_elevation_gain_m": 12.0,
+  "start_date": "2026-12-31T07:13:31Z",
+  "id": 21535637249,
+  "map_polyline": "}_v~C~tirNLGfBg@\\GtAa@zAYd@M\\GvAMXIj@I~AQXGdBUzAa@jB[tCUlASf@At@KfAKh@InBWx@G`BS`AU|@KxAY`@?v@HN?z@Mx@@VGt@EnD_@n@FN?d@I~@GlFq@|Fi@d@IdBKnAM|E[zAOp@AhAOrBMdHo@rBKv@M~AMjEUlBOf@KdAGx@MxCOdBOlCQzAMD?HNB^Jr@Dr@?|AF\\Io@Ao@Go@A]E_@Cq@GIQ?}@LuCLgDVgABkARmCPkALqADeCT_BJsDZeHf@wBP{@DqAL}BPk@JmCNaAJsE\\wKpAs@Bo@F{@Gq@HwAHaCZo@NiA@m@Ie@AaDb@a@NyALoDf@c@@eAJyARQ?_Hx@iAReBb@sAJ[HaBVk@Fa@Hi@DoAR}AXYL}@PuA^o@Nk@TU@ULqAb@IF@DB@DAf@]d@S"
 }
